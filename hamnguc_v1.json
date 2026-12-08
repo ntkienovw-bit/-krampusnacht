@@ -12,7 +12,8 @@
     "firstNight": 30,
     "otherNight": 0,
     "reminders": [],
-    "setup": true
+    "setup": true,
+    "image": "https://raw.githubusercontent.com/ntkienovw-bit/-krampusnacht/main/dd_seer.png"
   },
   {
     "id": "dd_nymph",
@@ -24,7 +25,8 @@
     "reminders": [
       "Đã chọn"
     ],
-    "setup": false
+    "setup": false,
+    "image": "https://raw.githubusercontent.com/ntkienovw-bit/-krampusnacht/main/dd_nymph.png"
   },
   {
     "id": "dd_elf",
@@ -36,7 +38,8 @@
     "reminders": [
       "Đã dùng"
     ],
-    "setup": false
+    "setup": false,
+    "image": "https://raw.githubusercontent.com/ntkienovw-bit/-krampusnacht/main/dd_elf.png"
   },
   {
     "id": "dd_lunar",
@@ -46,7 +49,8 @@
     "firstNight": 41,
     "otherNight": 0,
     "reminders": [],
-    "setup": false
+    "setup": false,
+    "image": "https://raw.githubusercontent.com/ntkienovw-bit/-krampusnacht/main/dd_lunar.png"
   },
   {
     "id": "dd_paladin",
@@ -58,7 +62,8 @@
     "reminders": [
       "Bảo vệ"
     ],
-    "setup": false
+    "setup": false,
+    "image": "https://raw.githubusercontent.com/ntkienovw-bit/-krampusnacht/main/dd_paladin.png"
   },
   {
     "id": "dd_berserker",
@@ -70,7 +75,8 @@
     "reminders": [
       "Đã dùng"
     ],
-    "setup": false
+    "setup": false,
+    "image": "https://raw.githubusercontent.com/ntkienovw-bit/-krampusnacht/main/dd_berserker.png"
   },
   {
     "id": "dd_mage",
@@ -82,7 +88,8 @@
     "reminders": [
       "Đã biết"
     ],
-    "setup": false
+    "setup": false,
+    "image": "https://raw.githubusercontent.com/ntkienovw-bit/-krampusnacht/main/dd_mage.png"
   },
   {
     "id": "dd_guardian",
@@ -94,7 +101,8 @@
     "reminders": [
       "Bảo vệ"
     ],
-    "setup": false
+    "setup": false,
+    "image": "https://raw.githubusercontent.com/ntkienovw-bit/-krampusnacht/main/dd_guardian.png"
   },
   {
     "id": "dd_phantom",
@@ -106,7 +114,8 @@
     "reminders": [
       "Đã dùng"
     ],
-    "setup": true
+    "setup": true,
+    "image": "https://raw.githubusercontent.com/ntkienovw-bit/-krampusnacht/main/dd_phantom.png"
   },
   {
     "id": "dd_sorcerer",
@@ -118,7 +127,8 @@
     "reminders": [
       "Đã dùng"
     ],
-    "setup": false
+    "setup": false,
+    "image": "https://raw.githubusercontent.com/ntkienovw-bit/-krampusnacht/main/dd_sorcerer.png"
   },
   {
     "id": "dd_hunter",
@@ -130,7 +140,8 @@
     "reminders": [
       "Đề cử"
     ],
-    "setup": false
+    "setup": false,
+    "image": "https://raw.githubusercontent.com/ntkienovw-bit/-krampusnacht/main/dd_hunter.png"
   },
   {
     "id": "dd_phoenix",
@@ -142,7 +153,8 @@
     "reminders": [
       "Bảo vệ độc"
     ],
-    "setup": false
+    "setup": false,
+    "image": "https://raw.githubusercontent.com/ntkienovw-bit/-krampusnacht/main/dd_phoenix.png"
   },
   {
     "id": "dd_warrior",
@@ -154,7 +166,8 @@
     "reminders": [
       "Đã dùng"
     ],
-    "setup": true
+    "setup": true,
+    "image": "https://raw.githubusercontent.com/ntkienovw-bit/-krampusnacht/main/dd_warrior.png"
   },
   {
     "id": "dd_mimic",
@@ -166,7 +179,8 @@
     "reminders": [
       "Bắt chước"
     ],
-    "setup": false
+    "setup": false,
+    "image": "https://raw.githubusercontent.com/ntkienovw-bit/-krampusnacht/main/dd_mimic.png"
   },
   {
     "id": "dd_deathknight",
@@ -178,7 +192,8 @@
     "reminders": [
       "Drunk"
     ],
-    "setup": false
+    "setup": false,
+    "image": "https://raw.githubusercontent.com/ntkienovw-bit/-krampusnacht/main/dd_deathknight.png"
   },
   {
     "id": "dd_swordofdestiny",
@@ -190,7 +205,8 @@
     "reminders": [
       "Đã chọn"
     ],
-    "setup": false
+    "setup": false,
+    "image": "https://raw.githubusercontent.com/ntkienovw-bit/-krampusnacht/main/dd_swordofdestiny.png"
   },
   {
     "id": "dd_hellsfang",
@@ -200,7 +216,8 @@
     "firstNight": 0,
     "otherNight": 0,
     "reminders": [],
-    "setup": false
+    "setup": false,
+    "image": "https://raw.githubusercontent.com/ntkienovw-bit/-krampusnacht/main/dd_hellsfang.png"
   },
   {
     "id": "dd_spellcaster",
@@ -212,7 +229,8 @@
     "reminders": [
       "Đã dùng"
     ],
-    "setup": true
+    "setup": true,
+    "image": "https://raw.githubusercontent.com/ntkienovw-bit/-krampusnacht/main/dd_spellcaster.png"
   },
   {
     "id": "dd_shadow",
@@ -225,7 +243,8 @@
       "Độc",
       "Chết"
     ],
-    "setup": false
+    "setup": false,
+    "image": "https://raw.githubusercontent.com/ntkienovw-bit/-krampusnacht/main/dd_shadow.png"
   },
   {
     "id": "dd_necromancer",
@@ -237,7 +256,8 @@
     "reminders": [
       "Đã dùng"
     ],
-    "setup": false
+    "setup": false,
+    "image": "https://raw.githubusercontent.com/ntkienovw-bit/-krampusnacht/main/dd_necromancer.png"
   },
   {
     "id": "dd_warlock",
@@ -249,7 +269,8 @@
     "reminders": [
       "Độc"
     ],
-    "setup": false
+    "setup": false,
+    "image": "https://raw.githubusercontent.com/ntkienovw-bit/-krampusnacht/main/dd_warlock.png"
   },
   {
     "id": "dd_trickster",
@@ -261,7 +282,8 @@
     "reminders": [
       "Độc"
     ],
-    "setup": false
+    "setup": false,
+    "image": "https://raw.githubusercontent.com/ntkienovw-bit/-krampusnacht/main/dd_trickster.png"
   },
   {
     "id": "dd_wyvern",
@@ -274,7 +296,8 @@
       "Chết",
       "Độc"
     ],
-    "setup": false
+    "setup": false,
+    "image": "https://raw.githubusercontent.com/ntkienovw-bit/-krampusnacht/main/dd_wyvern.png"
   },
   {
     "id": "dd_hydra",
@@ -286,6 +309,7 @@
     "reminders": [
       "Chết"
     ],
-    "setup": true
+    "setup": true,
+    "image": "https://raw.githubusercontent.com/ntkienovw-bit/-krampusnacht/main/dd_hydra.png"
   }
 ]
