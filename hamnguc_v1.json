@@ -1,0 +1,291 @@
+[
+  {
+    "id": "_meta",
+    "name": "Hầm Ngục Rồng",
+    "author": "[TÊN TÁC GIẢ]"
+  },
+  {
+    "id": "dd_seer",
+    "name": "Seer",
+    "team": "townsfolk",
+    "ability": "Đêm đầu tiên, bạn biết 3 chức năng: 1 có trong game, 1 không có và 1 là bluff của Demon.",
+    "firstNight": 30,
+    "otherNight": 0,
+    "reminders": [],
+    "setup": true
+  },
+  {
+    "id": "dd_nymph",
+    "name": "Nymph",
+    "team": "townsfolk",
+    "ability": "Mỗi đêm, chọn 1 người chơi. Nếu bạn chết, bạn sẽ biết những người bạn đã chọn trước đó có phe ác hay không.",
+    "firstNight": 0,
+    "otherNight": 25,
+    "reminders": [
+      "Đã chọn"
+    ],
+    "setup": false
+  },
+  {
+    "id": "dd_elf",
+    "name": "Elf",
+    "team": "townsfolk",
+    "ability": "1 lần duy nhất, buổi tối, chọn 1 người chơi đã chết. Nếu họ là Townsfolk thì bạn có chức năng của họ.",
+    "firstNight": 0,
+    "otherNight": 45,
+    "reminders": [
+      "Đã dùng"
+    ],
+    "setup": false
+  },
+  {
+    "id": "dd_lunar",
+    "name": "Lunar",
+    "team": "townsfolk",
+    "ability": "Đêm đầu tiên, bạn biết 2 chức năng phe tốt và 2 chức năng phe ác, duy nhất 2 chức năng có trong game.",
+    "firstNight": 41,
+    "otherNight": 0,
+    "reminders": [],
+    "setup": false
+  },
+  {
+    "id": "dd_paladin",
+    "name": "Paladin",
+    "team": "townsfolk",
+    "ability": "Mỗi đêm*, chọn 2 người khác bản thân. Nếu 2 người đó đều phe tốt, họ không thể chết vào buổi tối.",
+    "firstNight": 0,
+    "otherNight": 26,
+    "reminders": [
+      "Bảo vệ"
+    ],
+    "setup": false
+  },
+  {
+    "id": "dd_berserker",
+    "name": "Berserker",
+    "team": "townsfolk",
+    "ability": "1 lần duy nhất, buổi tối, bạn chọn 1 người chơi. Nếu họ là Minion, họ chết.",
+    "firstNight": 0,
+    "otherNight": 35,
+    "reminders": [
+      "Đã dùng"
+    ],
+    "setup": false
+  },
+  {
+    "id": "dd_mage",
+    "name": "Mage",
+    "team": "townsfolk",
+    "ability": "Đêm đầu tiên, bạn biết 1 chức năng có trong game. Nếu bạn chết, bạn sẽ đưa chức năng đó cho 1 người chơi Townsfolk khác.",
+    "firstNight": 42,
+    "otherNight": 0,
+    "reminders": [
+      "Đã biết"
+    ],
+    "setup": false
+  },
+  {
+    "id": "dd_guardian",
+    "name": "Guardian",
+    "team": "townsfolk",
+    "ability": "Mỗi đêm*, chọn 1 người chơi (khác mỗi đêm). Họ không thể chết bởi Quỷ.",
+    "firstNight": 0,
+    "otherNight": 27,
+    "reminders": [
+      "Bảo vệ"
+    ],
+    "setup": false
+  },
+  {
+    "id": "dd_phantom",
+    "name": "Phantom",
+    "team": "townsfolk",
+    "ability": "1 lần duy nhất, buổi tối, bạn chọn 1 chức năng Townsfolk và Outsider trong kịch bản. Bạn biết 1 trong 2 người ai là chức năng đó (+0 hoặc +1 Outsider).",
+    "firstNight": 0,
+    "otherNight": 36,
+    "reminders": [
+      "Đã dùng"
+    ],
+    "setup": true
+  },
+  {
+    "id": "dd_sorcerer",
+    "name": "Sorcerer",
+    "team": "townsfolk",
+    "ability": "1 lần duy nhất, buổi tối, chọn 1 người chơi đã chết. Người được chọn là Townsfolk sẽ hồi sinh và trở thành 1 chức năng Townsfolk không có trong game.",
+    "firstNight": 0,
+    "otherNight": 46,
+    "reminders": [
+      "Đã dùng"
+    ],
+    "setup": false
+  },
+  {
+    "id": "dd_hunter",
+    "name": "Hunter",
+    "team": "townsfolk",
+    "ability": "Nếu bạn đề cử vào ban ngày, buổi tối bạn biết người mình đề cử là cùng phe hoặc khác phe (1 người dân bị đăng kí là phe ác).",
+    "firstNight": 0,
+    "otherNight": 38,
+    "reminders": [
+      "Đề cử"
+    ],
+    "setup": false
+  },
+  {
+    "id": "dd_phoenix",
+    "name": "Phoenix",
+    "team": "townsfolk",
+    "ability": "Mỗi đêm*, chọn 1 người chơi. Người đó được bảo vệ khỏi hiệu ứng độc. Nếu bạn biết mình chết, toàn bộ phe tốt đêm hôm đó được bảo vệ khỏi hiệu ứng độc.",
+    "firstNight": 0,
+    "otherNight": 28,
+    "reminders": [
+      "Bảo vệ độc"
+    ],
+    "setup": false
+  },
+  {
+    "id": "dd_warrior",
+    "name": "Warrior",
+    "team": "townsfolk",
+    "ability": "1 lần duy nhất, buổi tối*, chọn 1 người chơi đang sống. Nếu người bạn chọn trúng là Sword of Destiny thì đêm sau. Mỗi đêm chọn 1 người chơi, nếu là Minion thì họ chết (+1 Sword of Destiny).",
+    "firstNight": 0,
+    "otherNight": 37,
+    "reminders": [
+      "Đã dùng"
+    ],
+    "setup": true
+  },
+  {
+    "id": "dd_mimic",
+    "name": "Mimic",
+    "team": "outsider",
+    "ability": "Mỗi đêm*, chọn 1 người chơi đang sống khác bản thân. Nếu người đó bị giết vào buổi tối, bạn chết theo.",
+    "firstNight": 0,
+    "otherNight": 22,
+    "reminders": [
+      "Bắt chước"
+    ],
+    "setup": false
+  },
+  {
+    "id": "dd_deathknight",
+    "name": "Death Knight",
+    "team": "outsider",
+    "ability": "Nếu bạn chết vào ban ngày hoặc buổi tối, toàn bộ Townsfolk bị drunk đến sáng hôm sau.",
+    "firstNight": 0,
+    "otherNight": 0,
+    "reminders": [
+      "Drunk"
+    ],
+    "setup": false
+  },
+  {
+    "id": "dd_swordofdestiny",
+    "name": "Sword of Destiny",
+    "team": "outsider",
+    "ability": "Mỗi đêm, chọn 1 người chơi đang sống khác bản thân (khác mỗi đêm). Nếu bạn chọn hết toàn bộ người chơi là Townsfolk thì phe bạn thua. Nếu bạn bị Warrior hoặc Shadow chọn thì bạn chết luôn.",
+    "firstNight": 0,
+    "otherNight": 23,
+    "reminders": [
+      "Đã chọn"
+    ],
+    "setup": false
+  },
+  {
+    "id": "dd_hellsfang",
+    "name": "Hell's Fang",
+    "team": "outsider",
+    "ability": "Nếu bạn chết vào ban ngày, Demon sẽ sử dụng 1 lần duy nhất chức năng của Minion bất kì trong đêm đó.",
+    "firstNight": 0,
+    "otherNight": 0,
+    "reminders": [],
+    "setup": false
+  },
+  {
+    "id": "dd_spellcaster",
+    "name": "Spellcaster",
+    "team": "minion",
+    "ability": "Nếu có 1 Outsider chết, buổi tối, chọn 1 Minion. Người đó trở thành chức năng Minion không có trong game, bạn biết Outsider nào có trong game (+1 Outsider).",
+    "firstNight": 0,
+    "otherNight": 33,
+    "reminders": [
+      "Đã dùng"
+    ],
+    "setup": true
+  },
+  {
+    "id": "dd_shadow",
+    "name": "Shadow",
+    "team": "minion",
+    "ability": "Mỗi đêm, chọn 1 người chơi, họ bị độc. Nếu người bạn chọn trúng là Sword of Destiny thì đêm sau. Mỗi đêm, chọn 1 người chơi, họ chết kể cả họ không thể chết.",
+    "firstNight": 0,
+    "otherNight": 34,
+    "reminders": [
+      "Độc",
+      "Chết"
+    ],
+    "setup": false
+  },
+  {
+    "id": "dd_necromancer",
+    "name": "Necromancer",
+    "team": "minion",
+    "ability": "1 lần duy nhất, buổi tối*, chọn 1 người chơi đã chết. Người được chọn sẽ hồi sinh, trở thành phe ác và có chức năng Minion/Demon không có trong game.",
+    "firstNight": 0,
+    "otherNight": 39,
+    "reminders": [
+      "Đã dùng"
+    ],
+    "setup": false
+  },
+  {
+    "id": "dd_warlock",
+    "name": "Warlock",
+    "team": "minion",
+    "ability": "Nếu Townsfolk đề cử bạn và bạn bị treo cổ chết, thì họ sẽ bị độc đến hết game.",
+    "firstNight": 0,
+    "otherNight": 0,
+    "reminders": [
+      "Độc"
+    ],
+    "setup": false
+  },
+  {
+    "id": "dd_trickster",
+    "name": "Trickster",
+    "team": "minion",
+    "ability": "Mỗi đêm, chọn 1 người chơi. Bạn biết họ là chức năng gì, người bạn chọn sẽ bị độc.",
+    "firstNight": 0,
+    "otherNight": 32,
+    "reminders": [
+      "Độc"
+    ],
+    "setup": false
+  },
+  {
+    "id": "dd_wyvern",
+    "name": "Wyvern",
+    "team": "demon",
+    "ability": "Mỗi đêm*, chọn 1 người chơi, họ chết. Sáng hôm sau, nếu bạn đề cử 1 người là phe tốt thì họ sẽ bị độc từ tối nay đến sáng hôm sau.",
+    "firstNight": 0,
+    "otherNight": 50,
+    "reminders": [
+      "Chết",
+      "Độc"
+    ],
+    "setup": false
+  },
+  {
+    "id": "dd_hydra",
+    "name": "Hydra",
+    "team": "demon",
+    "ability": "Mỗi đêm*, chọn 2 người chơi. Nếu 2 người khác loại chức năng, họ chết. Nếu họ cùng loại chức năng, 1 trong 2 sẽ chết bởi quản trò chọn (+1 Outsider).",
+    "firstNight": 0,
+    "otherNight": 51,
+    "reminders": [
+      "Chết"
+    ],
+    "setup": true
+  }
+]
